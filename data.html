@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Data Converter</title>
+
+  <link rel="stylesheet" href="data.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+  <button
+    class="back-btn"
+    onclick="history.back()"
+  >
+    ⬅
+  </button>
+
+  <h1>Data Converter</h1>
+
+  <button
+    class="theme-btn"
+    onclick="toggleTheme()"
+  >
+    🌙
+  </button>
+
+</header>
+
+<div class="card">
+
+  <!-- INPUT -->
+
+  <input
+    type="number"
+    id="inputData"
+    placeholder="Enter Value"
+  >
+
+  <!-- FROM -->
+
+  <select id="fromType">
+
+    <option value="bit">Bit</option>
+
+    <option value="byte">Byte</option>
+
+    <option value="kb">Kilobyte</option>
+
+    <option value="mb">Megabyte</option>
+
+    <option value="gb">Gigabyte</option>
+
+    <option value="tb">Terabyte</option>
+
+  </select>
+
+  <!-- TO -->
+
+  <select id="toType">
+
+    <option value="byte">Byte</option>
+
+    <option value="bit">Bit</option>
+
+    <option value="kb">Kilobyte</option>
+
+    <option value="mb">Megabyte</option>
+
+    <option value="gb">Gigabyte</option>
+
+    <option value="tb">Terabyte</option>
+
+  </select>
+
+  <!-- RESULT -->
+
+  <div id="result">
+
+    Result
+
+  </div>
+
+</div>
+
+<script src="data.js"></script>
+
+</body>
+</html>

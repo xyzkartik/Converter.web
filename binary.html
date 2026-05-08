@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Number System Converter</title>
+
+  <link rel="stylesheet" href="binary.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+  <button
+    class="back-btn"
+    onclick="history.back()"
+  >
+    ⬅
+  </button>
+
+  <h1>Number Converter</h1>
+
+  <button
+    class="theme-btn"
+    onclick="toggleTheme()"
+  >
+    🌙
+  </button>
+
+</header>
+
+<div class="card">
+
+  <!-- INPUT -->
+
+  <input
+    type="text"
+    id="inputNumber"
+    placeholder="Enter Number"
+  >
+
+  <!-- FROM -->
+
+  <select title="binary" id="fromType">
+
+    <option value="decimal">
+      Decimal
+    </option>
+
+    <option value="binary">
+      Binary
+    </option>
+
+    <option value="octal">
+      Octal
+    </option>
+
+    <option value="hex">
+      Hexadecimal
+    </option>
+
+  </select>
+
+  <!-- TO -->
+
+  <select title="binary" id="toType">
+
+    <option value="binary">
+      Binary
+    </option>
+
+    <option value="decimal">
+      Decimal
+    </option>
+
+    <option value="octal">
+      Octal
+    </option>
+
+    <option value="hex">
+      Hexadecimal
+    </option>
+
+  </select>
+
+  <!-- RESULT -->
+
+  <div id="result">
+
+    Result
+
+  </div>
+
+</div>
+
+<script src="binary.js"></script>
+
+</body>
+</html>

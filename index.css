@@ -1,0 +1,128 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+}
+
+.navbar{
+  background:#020617;
+  padding:20px 40px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.logo img{
+  width:70px;
+}
+
+.theme-btn{
+  width:45px;
+  height:45px;
+
+  border:none;
+  border-radius:10px;
+
+  background:#334155;
+  color:white;
+
+  cursor:pointer;
+}
+
+h2{
+  text-align:center;
+  margin:30px 0;
+  font-size:35px;
+}
+
+.container{
+  width:90%;
+  margin:auto;
+
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+
+  gap:30px;
+}
+
+.card{
+  text-decoration:none;
+  color:white;
+
+  padding:80px 20px;
+
+  border-radius:30px;
+
+  text-align:center;
+
+  font-size:30px;
+
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.physics{
+  background:#2563eb;
+}
+
+.currency{
+  background:#16a34a;
+}
+
+.data{
+  background:#9333ea;
+}
+
+.binary{
+  background:#ea580c;
+}
+
+.footer{
+  margin-top:40px;
+  padding:20px;
+
+  text-align:center;
+
+  background:#020617;
+}
+
+.light{
+  background:#f1f5f9;
+  color:black;
+}
+
+.light .navbar{
+  background:#e2e8f0;
+}
+
+.light .footer{
+  background:#e2e8f0;
+}
+
+.light .card{
+  color:white;
+}
+
+@media(max-width:768px){
+
+  .container{
+    grid-template-columns:1fr;
+  }
+
+}

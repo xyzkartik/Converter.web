@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Physics Converter</title>
+
+  <link rel="stylesheet" href="physics.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+  <button
+    class="back-btn"
+    onclick="history.back()"
+  >
+    ⬅
+  </button>
+
+  <h1>Physics Converter</h1>
+
+  <button
+    class="theme-btn"
+    onclick="toggleTheme()"
+  >
+    🌙
+  </button>
+
+</header>
+
+<div class="container">
+
+  <!-- TIME -->
+
+  <div class="card">
+
+    <h2>Time Converter</h2>
+
+    <input
+      type="number"
+      id="timeValue"
+      placeholder="Enter Time"
+    >
+
+    <select id="timeType">
+
+      <option value="sec">Second</option>
+
+      <option value="msec">Millisecond</option>
+
+      <option value="min">Minute</option>
+
+      <option value="hr">Hour</option>
+
+      <option value="day">Day</option>
+
+      <option value="year">Year</option>
+
+    </select>
+
+    <div class="result" id="timeResult">
+
+      Result
+
+    </div>
+
+  </div>
+
+  <!-- LENGTH -->
+
+  <div class="card">
+
+    <h2>Length Converter</h2>
+
+    <input
+      type="number"
+      id="lengthValue"
+      placeholder="Enter Length"
+    >
+
+    <select id="lengthType">
+
+      <option value="km">Kilometer</option>
+
+      <option value="hm">Hectometer</option>
+
+      <option value="dam">Decameter</option>
+
+      <option value="m">Meter</option>
+
+      <option value="dm">Decimeter</option>
+
+      <option value="cm">Centimeter</option>
+
+      <option value="mm">Millimeter</option>
+
+    </select>
+
+    <div class="result" id="lengthResult">
+
+      Result
+
+    </div>
+
+  </div>
+
+  <!-- MASS -->
+
+  <div class="card">
+
+    <h2>Mass Converter</h2>
+
+    <input
+      type="number"
+      id="massValue"
+      placeholder="Enter Mass"
+    >
+
+    <select id="massType">
+
+      <option value="kg">Kilogram</option>
+
+      <option value="g">Gram</option>
+
+      <option value="mg">Milligram</option>
+
+    </select>
+
+    <div class="result" id="massResult">
+
+      Result
+
+    </div>
+
+  </div>
+
+  <!-- TEMPERATURE -->
+
+  <div class="card">
+
+    <h2>Temperature Converter</h2>
+
+    <input
+      type="number"
+      id="tempValue"
+      placeholder="Enter Temperature"
+    >
+
+    <select id="tempType">
+
+      <option value="c">Celsius</option>
+
+      <option value="f">Fahrenheit</option>
+
+      <option value="k">Kelvin</option>
+
+    </select>
+
+    <div class="result" id="tempResult">
+
+      Result
+
+    </div>
+
+  </div>
+
+  <!-- PRESSURE -->
+
+  <div class="card">
+
+    <h2>Pressure Converter</h2>
+
+    <input
+      type="number"
+      id="pressureValue"
+      placeholder="Enter Pressure"
+    >
+
+    <select id="pressureType">
+
+      <option value="pa">Pascal</option>
+
+      <option value="kpa">KiloPascal</option>
+
+      <option value="bar">Bar</option>
+
+    </select>
+
+    <div class="result" id="pressureResult">
+
+      Result
+
+    </div>
+
+  </div>
+
+  <!-- SPEED -->
+
+  <div class="card">
+
+    <h2>Speed Converter</h2>
+
+    <input
+      type="number"
+      id="speedValue"
+      placeholder="Enter Speed"
+    >
+
+    <select id="speedType">
+
+      <option value="ms">m/s</option>
+
+      <option value="kmh">km/h</option>
+
+      <option value="mph">mph</option>
+
+    </select>
+
+    <div class="result" id="speedResult">
+
+      Result
+
+    </div>
+
+  </div>
+
+  <!-- ENERGY -->
+
+  <div class="card">
+
+    <h2>Energy Converter</h2>
+
+    <input
+      type="number"
+      id="energyValue"
+      placeholder="Enter Energy"
+    >
+
+
+
+    
+    <select id="energyType">
+
+      <option value="j">Joule</option>
+
+      <option value="kj">KiloJoule</option>
+
+      <option value="cal">Calorie</option>
+
+    </select>
+
+    <div class="result" id="energyResult">
+
+      Result
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="physics.js"></script>
+
+</body>
+</html>
